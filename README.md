@@ -5,7 +5,6 @@ An intelligent sports quiz generator that combines **Historical Sports Facts**, 
 The project demonstrates **Retrieval-Augmented Generation (RAG)** by retrieving information from a local **ChromaDB Vector Database** and the internet before generating quiz questions.
 
 ---
-
 # 📌 Project Overview
 
 Traditional quiz applications use fixed questions stored in a database, making them repetitive and outdated.
