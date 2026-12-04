@@ -16,6 +16,8 @@ This project solves that problem by:
 - Combining both sources using RAG
 - Generating AI-powered quizzes using Google Gemini
 
+
+
 ---
 
 # 🎯 Project Goal
