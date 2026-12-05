@@ -15,9 +15,6 @@ This project solves that problem by:
 - Retrieving recent sports news using DuckDuckGo
 - Combining both sources using RAG
 - Generating AI-powered quizzes using Google Gemini
-
-
-
 ---
 
 # 🎯 Project Goal
